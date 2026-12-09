@@ -6,8 +6,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=LuisT-ls&color=9D36F7&style=for-the-badge&label=VISUALIZAÇÕES+DO+PERFIL)
 
-### 🟢 Disponível para novas oportunidades — Remoto / PJ / CLT
-
 [![Portfólio](https://img.shields.io/badge/🌐_Portfólio-6c5ce7?style=for-the-badge)](https://luistls.vercel.app)
 [![Currículo](https://img.shields.io/badge/📄_Baixar_Currículo-6c5ce7?style=for-the-badge)](https://github.com/LuisT-ls/LuisT-ls/raw/main/curriculo.pdf)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luist_ls@outlook.pt)
@@ -20,7 +18,7 @@
 Olá! Sou desenvolvedor full stack júnior na [**MindTech**](https://onehealth.tec.br/), onde trabalho com Vue.js. Também sou cofundador e CTO da [HAO](https://historicoacademico.com.br) e pesquisador PIBIC na UFBA, com foco em cidades inteligentes inclusivas. Minha paixão está em combinar criatividade com tecnologia para desenvolver soluções inovadoras.
 
 - 🎓 **Formação**: Graduado com Honras em Ciência, Tecnologia e Inovação — UFBA
-- 💻 **Foco**: Desenvolvimento Web Full Stack (Next.js, TypeScript, Node.js)
+- 💻 **Foco**: Desenvolvimento Web Full Stack (Next.js, Vue.js, TypeScript, Node.js)
 - 🎯 **Objetivo**: Construir produtos reais, do código à produção
 
 ## 🛠️ Stack Tecnológico
