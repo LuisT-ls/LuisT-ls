@@ -7,7 +7,6 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=LuisT-ls&color=9D36F7&style=for-the-badge&label=VISUALIZAÇÕES+DO+PERFIL)
 
 [![Portfólio](https://img.shields.io/badge/🌐_Portfólio-6c5ce7?style=for-the-badge)](https://luistls.vercel.app)
-[![Currículo](https://img.shields.io/badge/📄_Baixar_Currículo-6c5ce7?style=for-the-badge)](https://github.com/LuisT-ls/LuisT-ls/raw/main/curriculo.pdf)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luist_ls@outlook.pt)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-tei/)
 
