@@ -17,7 +17,7 @@
 
 ## 🚀 Sobre Mim
 
-Olá! Sou desenvolvedor full stack, cofundador e CTO da [HAO](https://historicoacademico.com.br) e pesquisador PIBIC na UFBA, com foco em cidades inteligentes inclusivas. Minha paixão está em combinar criatividade com tecnologia para desenvolver soluções inovadoras.
+Olá! Sou desenvolvedor full stack na **Mindtech**, onde trabalho com Vue.js. Também sou cofundador e CTO da [HAO](https://historicoacademico.com.br) e pesquisador PIBIC na UFBA, com foco em cidades inteligentes inclusivas. Minha paixão está em combinar criatividade com tecnologia para desenvolver soluções inovadoras.
 
 - 🎓 **Formação**: Graduado com Honras em Ciência, Tecnologia e Inovação — UFBA
 - 💻 **Foco**: Desenvolvimento Web Full Stack (Next.js, TypeScript, Node.js)
