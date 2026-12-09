@@ -19,9 +19,9 @@
 
 Olá! Sou desenvolvedor full stack, cofundador e CTO da [HAO](https://historicoacademico.com.br) e pesquisador PIBIC na UFBA, com foco em cidades inteligentes inclusivas. Minha paixão está em combinar criatividade com tecnologia para desenvolver soluções inovadoras.
 
-🎓 **Formação**: Graduado com Honras em Ciência, Tecnologia e Inovação - UFBA
-💻 **Foco**: Desenvolvimento Web Full Stack (Next.js, TypeScript, Node.js)
-🎯 **Objetivo**: Construir produtos reais, do código à produção
+- 🎓 **Formação**: Graduado com Honras em Ciência, Tecnologia e Inovação — UFBA
+- 💻 **Foco**: Desenvolvimento Web Full Stack (Next.js, TypeScript, Node.js)
+- 🎯 **Objetivo**: Construir produtos reais, do código à produção
 
 ## 🛠️ Stack Tecnológico
 
@@ -53,19 +53,49 @@ Olá! Sou desenvolvedor full stack, cofundador e CTO da [HAO](https://historicoa
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats-kappa.vercel.app/api?username=LuisT-ls&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" height="180px" />
-  <img src="https://github-readme-stats-kappa.vercel.app/api/top-langs/?username=LuisT-ls&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" height="180px" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-kappa.vercel.app/api?username=LuisT-ls&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+    <img src="https://github-readme-stats-kappa.vercel.app/api?username=LuisT-ls&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" height="170px" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-kappa.vercel.app/api/top-langs/?username=LuisT-ls&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats-kappa.vercel.app/api/top-langs/?username=LuisT-ls&layout=compact&langs_count=8&theme=default&hide_border=true" alt="Linguagens mais usadas" height="170px" />
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=LuisT-ls&theme=tokyonight&hide_border=true&locale=pt_BR" />
+    <img src="https://streak-stats.demolab.com?user=LuisT-ls&theme=default&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" height="170px" />
+  </picture>
 </div>
 
 ## 🌟 Projeto em Destaque
 
-<div align="center">
-  <a href="https://historicoacademico.com.br">
-    <img src="https://img.shields.io/badge/HAO-Hist%C3%B3rico%20Acad%C3%AAmico%20Online-6c5ce7?style=for-the-badge&logo=vercel&logoColor=white" alt="HAO" />
-  </a>
-  <br/>
-  <sub>📚 Plataforma de gestão acadêmica com mais de 2.000 usuários · Modelo freemium via Stripe · Testes automatizados (Jest, Playwright) em CI/CD · Repositório privado (produto em produção)</sub>
-</div>
+<table>
+  <tr>
+    <td>
+      <h3>📚 <a href="https://historicoacademico.com.br">HAO — Histórico Acadêmico Online</a></h3>
+      <p>Plataforma de gestão acadêmica para universitários, da qual sou <b>cofundador e CTO</b>.</p>
+      <ul>
+        <li>👥 Mais de <b>2.000 usuários</b> ativos</li>
+        <li>💳 Modelo <b>freemium</b> com assinaturas via Stripe</li>
+        <li>🧪 Testes automatizados (Jest + Playwright) rodando em CI/CD</li>
+        <li>📱 Versão web e app mobile</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+      </p>
+      <p>
+        <a href="https://historicoacademico.com.br"><img src="https://img.shields.io/badge/Acessar_o_HAO-6c5ce7?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar o HAO" /></a>
+      </p>
+      <sub>🔒 Repositório privado — produto em produção.</sub>
+    </td>
+  </tr>
+</table>
 
 ### 🏆 Outros Projetos
 
@@ -77,12 +107,17 @@ Olá! Sou desenvolvedor full stack, cofundador e CTO da [HAO](https://historicoa
 
 4. **[Interpreta Python](https://github.com/LuisT-ls/interpreta-python)** — Interpretador Python que executa código direto no navegador via Pyodide (WebAssembly).
 
-## 📫 Vamos Conectar!
+## 🐍 Contribuições
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuisT-ls/LuisT-ls/main/assets/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/LuisT-ls/LuisT-ls/main/assets/github-contribution-grid-snake.svg" alt="Animação da cobrinha comendo o gráfico de contribuições" />
+  </picture>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-tei/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luist_ls@outlook.pt)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuisT-ls)
+---
 
+<div align="center">
+  <sub>💜 Obrigado pela visita! Fique à vontade para entrar em contato pelos links lá em cima.</sub>
 </div>
