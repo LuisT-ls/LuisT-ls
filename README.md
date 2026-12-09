@@ -98,7 +98,7 @@ Olá! Sou desenvolvedor full stack, cofundador e CTO da [HAO](https://historicoa
 
 ### 🏆 Outros Projetos
 
-1. **[Garranchos](https://github.com/LuisT-ls/excalidraw)** — Whiteboard online inspirado no Excalidraw, com desenho estilo "mão livre", múltiplos quadros persistidos, exportação para PNG/SVG/JSON e link compartilhável sem backend. [Demo](https://garranchos.vercel.app) · `Next.js · TypeScript · Canvas API · rough.js · Zustand`
+1. **[Garranchos](https://github.com/LuisT-ls/garranchos)** — Whiteboard online inspirado no Excalidraw, com desenho estilo "mão livre", múltiplos quadros persistidos, exportação para PNG/SVG/JSON e link compartilhável sem backend. [Demo](https://garranchos.vercel.app) · `Next.js · TypeScript · Canvas API · rough.js · Zustand`
 
 2. **[Fake Lumos](https://github.com/LuisT-ls/fakelumos1)** — Verificador de desinformação em tempo real com IA (Google Gemini), score de confiabilidade e acessibilidade avançada. `Next.js · React 19 · TypeScript · Google Gemini API`
 
