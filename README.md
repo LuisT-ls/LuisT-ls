@@ -14,7 +14,7 @@
 
 ## 🚀 Sobre Mim
 
-Olá! Atuo como desenvolvedor full stack júnior na [**MindTech**](https://onehealth.tec.br/) e sou cofundador e CTO da [**HAO**](https://historicoacademico.com.br), uma plataforma de gestão acadêmica com mais de 2.000 usuários. Em paralelo, sou pesquisador PIBIC na UFBA, com foco em cidades inteligentes inclusivas.
+Olá! Atuo como desenvolvedor full stack júnior na [**MindTech**](https://onehealth.tec.br/) e sou cofundador e CTO da [**HAO EDU**](https://historicoacademico.com.br), uma plataforma de gestão acadêmica com mais de 2.000 usuários. Em paralelo, sou pesquisador PIBIC na UFBA, com foco em cidades inteligentes inclusivas.
 
 - 🎓 **Formação**: Graduado com Honras em Ciência, Tecnologia e Inovação — UFBA
 - 💻 **Foco**: Desenvolvimento Web Full Stack (Next.js, Vue.js, TypeScript, Node.js)
